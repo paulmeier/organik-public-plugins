@@ -1,0 +1,32 @@
+# Checks a pull request that changes the list. The checks come from the main
+# branch, so a pull request can't change the rules it is checked by.
+name: Check
+
+on:
+  pull_request:
+    paths: ["*.json"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          path: main
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          path: change
+          persist-credentials: false
+      - run: node main/scripts/check.mjs change --base main
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

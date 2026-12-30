@@ -1,0 +1,39 @@
+name: Report a plugin
+description: A plugin does harm, or breaks the rules.
+title: "Report: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this.** Leave out your notes and anything private.
+        For a plugin that just doesn't work, ask its author in the plugin's own repository.
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin
+      description: Its id, such as `note-count`.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What is wrong?
+      options:
+        - It harms notes or loses them
+        - It sends data it shouldn't
+        - Offensive, or not right for its age rating
+        - It isn't what it says it is
+        - It copies someone else's work
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+    validations:
+      required: true
