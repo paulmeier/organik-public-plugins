@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "note-count",
+    "name": "Note count",
+    "author": "Paul Meier",
+    "description": "Shows how long the open note is, in words or characters. A small example for plugin authors.",
+    "repo": "paulmeier/demo-plugin"
+  }
+]
