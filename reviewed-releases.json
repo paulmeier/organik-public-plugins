@@ -1,1 +1,14 @@
-{}
+{
+  "note-count": {
+    "1.0.0": {
+      "reviewed": "2026-12-31",
+      "permissions": [
+        "note:read"
+      ],
+      "sha256": {
+        "main.js": "bb26c89aaeae141293d6782e5be6b74cc4380ac7c852a2bf9a49cf86a90c8888",
+        "manifest.json": "a199c8375b07b85f4a850f13489df32a6d4d2a67e013ea10a963b481b95741f9"
+      }
+    }
+  }
+}
