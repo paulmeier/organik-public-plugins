@@ -9,6 +9,16 @@
         "main.js": "bb26c89aaeae141293d6782e5be6b74cc4380ac7c852a2bf9a49cf86a90c8888",
         "manifest.json": "a199c8375b07b85f4a850f13489df32a6d4d2a67e013ea10a963b481b95741f9"
       }
+    },
+    "1.1.0": {
+      "reviewed": "2026-12-31",
+      "permissions": [
+        "note:read"
+      ],
+      "sha256": {
+        "main.js": "a2af3deece5692e3c6cba8e43e80006b49ac2f69590d2f9c40766509e9bbbd27",
+        "manifest.json": "a3d0a560b8e3886d2cfb145ae14c0c66cd4e24e34ecae147a4f0be9104154f76"
+      }
     }
   }
 }
