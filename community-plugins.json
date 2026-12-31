@@ -3,7 +3,7 @@
     "id": "note-count",
     "name": "Note count",
     "author": "Paul Meier",
-    "description": "Shows the word count and reading time of the note you have open. A small example for plugin authors.",
+    "description": "Shows the word count and reading time of the note you have open, and adds a command for them. A small example for plugin authors.",
     "repo": "paulmeier/demo-plugin"
   }
 ]
